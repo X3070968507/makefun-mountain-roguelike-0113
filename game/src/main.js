@@ -13,7 +13,7 @@ let state;
 function newRun(s) {
   state = {
     world: generateWorld(s), region: 0, x: 4, y: Math.floor(H / 2),
-    hp: 14, maxHp: 14, stones: 2, gear: [], turn: 0, shield: false,
+    hp: 15, maxHp: 15, stones: 2, gear: [], turn: 0, shield: false,
     questDone: false, over: false, outcome: '',
     clue: 'Find the clue stone (?) in region 3 — it never lies.',
     log: ['The mountain calls. Cross the pass, settle the quest, come back changed.'],
