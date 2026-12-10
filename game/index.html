@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>When the Mountain Calls — ASCII Roguelike</title>
+<style>
+  * { box-sizing: border-box; }
+  body { margin: 0; background: #0d1220; color: #e8e4d8; font-family: ui-monospace, Menlo, Consolas, monospace; }
+  header { padding: 10px 18px 4px; display: flex; justify-content: space-between; align-items: baseline; }
+  h1 { font-size: 26px; margin: 0; letter-spacing: 1px; color: #ffd98a; }
+  header span { color: #9fb4d8; font-size: 14px; }
+  main { display: flex; gap: 14px; padding: 8px 18px 14px; }
+  #map { background: #131a2e; border: 2px solid #3d4f7a; border-radius: 8px; padding: 12px 14px;
+         font-size: 21px; line-height: 1.18; margin: 0; white-space: pre; }
+  #panel { flex: 1; background: #131a2e; border: 2px solid #3d4f7a; border-radius: 8px;
+           padding: 12px 16px; font-size: 16px; line-height: 1.45; min-width: 330px; }
+  #panel h2 { font-size: 17px; margin: 10px 0 4px; color: #ffd98a; }
+  #panel h2:first-child { margin-top: 0; }
+  .quest { color: #a8e6a1; } .clue { color: #9fd8e8; } .warn { color: #ff9d8a; }
+  .gear { color: #ffd98a; } .log { color: #c9c2ae; font-size: 14px; }
+  #credits { padding: 0 18px 12px; color: #8a94ad; font-size: 13px; }
+  kbd { background: #26335a; border-radius: 3px; padding: 0 5px; }
+</style>
+</head>
+<body>
+<header><h1>WHEN THE MOUNTAIN CALLS</h1><span>an ASCII roguelike · one adventurer, nine regions, one quest</span></header>
+<main>
+  <pre id="map" aria-label="ASCII map of the mountain pass"></pre>
+  <section id="panel" aria-live="polite"></section>
+</main>
+<p id="credits">Original ASCII art and code; no external assets. Move <kbd>WASD</kbd>/<kbd>arrows</kbd> · wait <kbd>.</kbd> · use gear <kbd>Q</kbd> · throw stone <kbd>F</kbd> · new run <kbd>R</kbd></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
